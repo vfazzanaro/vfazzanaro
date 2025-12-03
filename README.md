@@ -1,3 +1,12 @@
 ## Hi there :sunglasses:
 
 My name is Vicente. I'm a full-stack developer. I'm currently studying and developing projects in HTML, CSS, and JavaScript. In the coming months, I will learn about React, Node, TypeScript, AI, and mobile development. I intend to apply for junior developer jobs. I learn easily and want to learn more.
+<br>
+<br>
+<img src="https://camo.githubusercontent.com/481e0cf03498bf92ad11b6be0f679fcb7121645d45818b8b0682edd51a0f3a7f/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f48544d4c2d3233393132303f7374796c653d666f722d7468652d6261646765266c6f676f3d68746d6c35266c6f676f436f6c6f723d7768697465"/>
+<br>
+<br>
+<img src="https://camo.githubusercontent.com/418ea487ef2bc348e9b8e09ec99ec056ccd68d788c618dcdcfe40a9ea77927b4/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4353532d3233393132303f267374796c653d666f722d7468652d6261646765266c6f676f3d63737333266c6f676f436f6c6f723d7768697465" />
+<br>
+<br>
+<img src="https://camo.githubusercontent.com/88b8bdce872268b3d0d7ec69e16716a0adf8fa0165eb6069bcb49e23bd5550ef/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4a6176615363726970742d4637444631453f7374796c653d666f722d7468652d6261646765266c6f676f3d6a617661736372697074266c6f676f436f6c6f723d626c61636b" />
